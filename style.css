@@ -7,7 +7,7 @@
 .header {
     width: 100%;
     min-height: 100vh;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Kanti-full.jpg/1138px-Kanti-full.jpg");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("Images/images (1).jpg");
     background-position: top;
     background-size: cover;
     position: relative;
